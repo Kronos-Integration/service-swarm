@@ -46,7 +46,7 @@
     "semantic-release": "^26.0.3"
   },
   "engines": {
-    "node": ">=24.12.0"
+    "node": ">=26.15.1"
   },
   "repository": {
     "type": "git",
